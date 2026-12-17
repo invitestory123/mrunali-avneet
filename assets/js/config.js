@@ -1,32 +1,36 @@
 window.INVITATION_CONFIG = {
   "site": {
-    "title": "Mrunali & Avneet — Wedding Invitation",
-    "description": "Together with their families, Mrunali Manoj Bhatt and Avneet Singh Gulati warmly invite you to celebrate their wedding festivities in Vadodara & Dehradun."
+    "title": "Avneet & Mrunali — Wedding Invitation",
+    "description": "Together with their families, Avneet Singh Gulati and Mrunali Manoj Bhatt warmly invite you to celebrate their wedding festivities in Vadodara & Dehradun."
   },
   "couple": {
-    "brideInitial": "M",
     "groomInitial": "A",
-    "bride": {
-      "name": "Mrunali Manoj Bhatt",
-      "relation": "Daughter of",
-      "parents": "Sheetal & Manoj Kumar Bhatt"
-    },
+    "brideInitial": "M",
     "groom": {
       "name": "Avneet Singh Gulati",
-      "relation": "Son of",
-      "parents": "Kanwaljeet Kaur & Arvind Singh Gulati"
+      "relation": "S/o Mr Arvind Gulati and Mrs Kanwaljeet Gulati",
+      "parents": "Grand S/o Mr Amarjeet S Gulati and Mrs Harbans K Gulati",
+      "brother": "Brother: Guronak Singh Gulati"
+    },
+    "bride": {
+      "name": "Mrunali Manoj Bhatt",
+      "relation": "D/o Mr Manoj Bhatt and Mrs Sheetal Bhatt",
+      "parents": "Grand D/o Mr Jagdishchandra Bhatt and Mrs Meenaben Jagdishchandra Bhatt",
+      "brother": "Brother: Dhruv Bhatt"
     }
   },
   "families": {
-    "bride": {
-      "heading": "Bride's Family",
-      "parents": "Manoj Kumar Bhatt & Sheetal Bhatt",
-      "sibling": "Brother · Dhruv Bhatt"
-    },
     "groom": {
       "heading": "Groom's Family",
-      "parents": "Arvind Singh Gulati & Kanwaljeet Kaur Gulati",
-      "sibling": "Brother · Ronak Singh Gulati"
+      "parents": "Mr Arvind Gulati & Mrs Kanwaljeet Gulati",
+      "grandparents": "Grand S/o Mr Amarjeet S Gulati & Mrs Harbans K Gulati",
+      "sibling": "Brother · Guronak Singh Gulati"
+    },
+    "bride": {
+      "heading": "Bride's Family",
+      "parents": "Mr Manoj Bhatt & Mrs Sheetal Bhatt",
+      "grandparents": "Grand D/o Mr Jagdishchandra Bhatt & Mrs Meenaben Jagdishchandra Bhatt",
+      "sibling": "Brother · Dhruv Bhatt"
     }
   },
   "enzo": {
@@ -43,7 +47,7 @@ window.INVITATION_CONFIG = {
     "invitation": "",
     "heroClosing": "as they celebrate love, laughter,\nand their forever beginning.",
     "welcomeTitle": "A Beautiful Beginning",
-    "welcomeBody": "With hearts full of gratitude and joy, we warmly invite you to join us across four unforgettable days of celebration—from vibrant traditions in Vadodara to a serene winter reception in the Mussoorie foothills. Your presence will make our joy complete.",
+    "welcomeBody": "With hearts full of gratitude and joy, we warmly invite you to join us across four unforgettable days of celebration—from sacred traditions and vibrant festivities in Vadodara to a serene winter reception in the Mussoorie foothills. Your presence will make our joy complete.",
     "gifts": "Your love, blessings, and presence at our celebrations are the greatest gifts we could ever ask for.",
     "closing": "We can't wait to celebrate with you.",
     "dua": "Two hearts, one beautiful journey.",
@@ -61,42 +65,7 @@ window.INVITATION_CONFIG = {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
     "music": "./media/music.mp3",
-    "enzo": {
-      "src": "./media/enzo/enzo-portrait.jpg",
-      "alt": "Enzo the Siberian Husky wearing a ruby silk bow tie for Mrunali and Avneet's wedding"
-    },
-    "gallery": [
-      {
-        "src": "./media/gallery/06-couple.jpg",
-        "alt": "Mrunali and Avneet dressed in traditional attire before carved palace doors",
-        "caption": "Hand in hand, stepping into forever"
-      },
-      {
-        "src": "./media/gallery/05-couple.jpg",
-        "alt": "Mrunali and Avneet smiling warmly in festive yellow and ivory attire",
-        "caption": "Warmth, colour, and quiet joy"
-      },
-      {
-        "src": "./media/gallery/01-couple.jpg",
-        "alt": "Mrunali and Avneet close together in soft golden light",
-        "caption": "Every glance feels like home"
-      },
-      {
-        "src": "./media/gallery/02-couple.jpg",
-        "alt": "Mrunali and Avneet smiling together on a sunlit beach",
-        "caption": "Sunlit days & ocean breeze"
-      },
-      {
-        "src": "./media/gallery/03-couple.jpg",
-        "alt": "Mrunali and Avneet laughing together candidly",
-        "caption": "The easiest laughter together"
-      },
-      {
-        "src": "./media/gallery/04-couple.jpg",
-        "alt": "Mrunali and Avneet cozy by a glowing holiday tree",
-        "caption": "Festive evenings & warm memories"
-      }
-    ]
+    "gallery": []
   },
   "program": [
     {
@@ -108,6 +77,11 @@ window.INVITATION_CONFIG = {
       "time": "28 Jan · 7:00 PM",
       "title": "Sangeet",
       "note": "Laxmi Vilas Palace, Gate No. 3, Vadodara"
+    },
+    {
+      "time": "29 Jan · 9:00 AM",
+      "title": "Anand Karaj",
+      "note": "Gurudwara Singh Sabha"
     },
     {
       "time": "29 Jan · 4:30 PM",
@@ -132,7 +106,7 @@ window.INVITATION_CONFIG = {
   },
   "dressCode": {
     "title": "Festive Royal",
-    "description": "Traditional Indian and formal attire is warmly encouraged across our celebrations—from vibrant Mehendi hues and shimmering Sangeet silhouettes to royal Baraat finery and winter-evening elegance in the Dehradun foothills.",
+    "description": "Traditional Indian and formal attire is warmly encouraged across our celebrations—from vibrant Mehendi hues, shimmering Sangeet silhouettes, and graceful Anand Karaj modesty to royal Baraat finery and winter-evening elegance in the Dehradun foothills.",
     "swatches": [
       "#6B1020",
       "#2D5016",
@@ -181,6 +155,25 @@ window.INVITATION_CONFIG = {
       }
     },
     {
+      "name": "Anand Karaj",
+      "icon": "anandkaraj",
+      "start": "2027-01-29T09:00:00+05:30",
+      "end": "2027-01-29T12:00:00+05:30",
+      "date": "29 January 2027",
+      "time": "9:00 AM",
+      "location": "Gurudwara Singh Sabha",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=Gurudwara+Singh+Sabha+Vadodara",
+      "theme": {
+        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
+        "text": "#3A070C",
+        "meta": "#A51520",
+        "accent": "#3A070C",
+        "border": "#C9A35F",
+        "onAccent": "#F1E3CE",
+        "button": "#3A070C"
+      }
+    },
+    {
       "name": "Baraat & Main Wedding",
       "icon": "barat",
       "start": "2027-01-29T16:30:00+05:30",
@@ -206,7 +199,7 @@ window.INVITATION_CONFIG = {
       "end": "2027-01-30T23:30:00+05:30",
       "date": "30 January 2027",
       "time": "7:30 PM",
-      "location": "Le Amritam",
+      "location": "Le Amritam, Dehradun",
       "mapLink": "https://www.google.com/maps/place/Le+Amritam/@30.3115611,78.0204655,17z/data=!3m1!4b1!4m9!3m8!1s0x390929a3c64b5e85:0xb35d10d1988f6263!5m2!4m1!1i2!8m2!3d30.3115565!4d78.0230404!16s%2Fg%2F11fn9v65wt",
       "theme": {
         "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",

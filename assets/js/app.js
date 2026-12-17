@@ -60,7 +60,7 @@
     if (brideEl) brideEl.innerHTML = formatDisplayName(config.couple.bride.name);
     if (groomEl) groomEl.innerHTML = formatDisplayName(config.couple.groom.name);
 
-    const coupleInline = `${firstWord(config.couple.bride.name)} <span>&amp;</span> ${firstWord(config.couple.groom.name)}`;
+    const coupleInline = `${firstWord(config.couple.groom.name)} <span>&amp;</span> ${firstWord(config.couple.bride.name)}`;
     const welcomeSig = $('#welcomeSignature');
     const closingNames = $('#closingNames');
     if (welcomeSig) welcomeSig.innerHTML = coupleInline;
@@ -637,6 +637,8 @@
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 35V14l18-4v21"/><circle cx="14" cy="36" r="4"/><circle cx="32" cy="32" r="4"/><path d="M18 20l18-4"/></svg>',
     rings:
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="29" r="10"/><circle cx="29" cy="29" r="10"/><path d="M29 15.5l-3-3.5 3-3 3 3z"/></svg>',
+    anandkaraj:
+      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38h28"/><path d="M14 38V23c0-6 4.5-10 10-13 5.5 3 10 7 10 13v15"/><path d="M24 6v4"/><circle cx="24" cy="23" r="4.5"/><path d="M19.5 38v-5.5a4.5 4.5 0 0 1 9 0V38"/></svg>',
     barat:
       '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h30"/><path d="M13 39V22l11-9 11 9v17"/><path d="M20 39v-9a4 4 0 0 1 8 0v9"/><path d="M24 7v4"/><circle cx="24" cy="6" r="1.5"/></svg>',
     cocktail:
@@ -649,7 +651,7 @@
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>';
 
   function coupleShortTitle() {
-    return `${firstWord(config.couple.bride.name)} & ${firstWord(config.couple.groom.name)}`;
+    return `${firstWord(config.couple.groom.name)} & ${firstWord(config.couple.bride.name)}`;
   }
 
   function buildEventData(ev) {

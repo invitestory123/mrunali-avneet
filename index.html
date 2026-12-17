@@ -4,16 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Mrunali &amp; Avneet — Wedding Invitation</title>
+    <title>Avneet &amp; Mrunali — Wedding Invitation</title>
     <meta
       name="description"
-      content="Together with their families, Mrunali Manoj Bhatt and Avneet Singh Gulati warmly invite you to celebrate their wedding festivities in Vadodara & Dehradun."
+      content="Together with their families, Avneet Singh Gulati and Mrunali Manoj Bhatt warmly invite you to celebrate their wedding festivities in Vadodara & Dehradun."
     />
 
-    <meta property="og:title" content="Mrunali &amp; Avneet — Wedding Invitation" />
+    <meta property="og:title" content="Avneet &amp; Mrunali — Wedding Invitation" />
     <meta
       property="og:description"
-      content="Together with their families, Mrunali Manoj Bhatt and Avneet Singh Gulati warmly invite you to celebrate their wedding festivities."
+      content="Together with their families, Avneet Singh Gulati and Mrunali Manoj Bhatt warmly invite you to celebrate their wedding festivities."
     />
     <meta property="og:type" content="website" />
 
@@ -26,10 +26,10 @@
     <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.4" />
     <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
     <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
-    <link rel="stylesheet" href="assets/css/custom-ruby.css?v=1" />
+    <link rel="stylesheet" href="assets/css/custom-ruby.css?v=2" />
 
-    <script src="assets/js/config.js?v=1" defer></script>
-    <script src="assets/js/app.js?v=1" defer></script>
+    <script src="assets/js/config.js?v=2" defer></script>
+    <script src="assets/js/app.js?v=2" defer></script>
     <script src="assets/js/v3-motion.js?v=3.4" defer></script>
     <script src="assets/js/v5-playback.js?v=5.2" defer></script>
     <style>
@@ -79,17 +79,19 @@
 
           <div class="couple-names">
             <div>
-              <h1 id="brideName"></h1>
-              <p data-bind="couple.bride.relation"></p>
-              <small data-bind="couple.bride.parents"></small>
+              <h1 id="groomName"></h1>
+              <p class="hero-family-line" data-bind="couple.groom.relation"></p>
+              <small data-bind="couple.groom.parents"></small>
+              <small class="hero-brother" data-bind="couple.groom.brother"></small>
             </div>
 
             <span class="name-ampersand">&amp;</span>
 
             <div>
-              <h1 id="groomName"></h1>
-              <p data-bind="couple.groom.relation"></p>
-              <small data-bind="couple.groom.parents"></small>
+              <h1 id="brideName"></h1>
+              <p class="hero-family-line" data-bind="couple.bride.relation"></p>
+              <small data-bind="couple.bride.parents"></small>
+              <small class="hero-brother" data-bind="couple.bride.brother"></small>
             </div>
           </div>
 
@@ -117,14 +119,16 @@
 
           <div class="families-grid reveal" aria-label="Our Families">
             <div class="family-card">
-              <span class="eyebrow" data-bind="families.bride.heading"></span>
-              <p class="family-parents" data-bind="families.bride.parents"></p>
-              <small class="family-sibling" data-bind="families.bride.sibling"></small>
-            </div>
-            <div class="family-card">
               <span class="eyebrow" data-bind="families.groom.heading"></span>
               <p class="family-parents" data-bind="families.groom.parents"></p>
+              <small class="family-grandparents" data-bind="families.groom.grandparents"></small>
               <small class="family-sibling" data-bind="families.groom.sibling"></small>
+            </div>
+            <div class="family-card">
+              <span class="eyebrow" data-bind="families.bride.heading"></span>
+              <p class="family-parents" data-bind="families.bride.parents"></p>
+              <small class="family-grandparents" data-bind="families.bride.grandparents"></small>
+              <small class="family-sibling" data-bind="families.bride.sibling"></small>
             </div>
           </div>
         </div>
@@ -187,33 +191,18 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      <section class="gallery-section section-pad" aria-label="Gallery">
-        <div class="section-shell">
-          <header class="section-heading reveal">
-            <span class="eyebrow">Our story</span>
-            <h2>Moments, softly held</h2>
-            <span class="ornament" aria-hidden="true"><i></i></span>
-          </header>
-
-          <div id="galleryFrame" class="gallery-frame reveal">
-            <div id="gallerySlides"></div>
-            <span class="gallery-corner gallery-corner-a" aria-hidden="true"></span>
-            <span class="gallery-corner gallery-corner-b" aria-hidden="true"></span>
-          </div>
-
-          <div id="galleryDots" class="gallery-dots reveal" aria-label="Choose gallery image"></div>
-        </div>
-      </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
       <section id="enzo" class="enzo-section section-pad" aria-label="Enzo's Personal Invitation">
         <div class="section-shell">
-          <div class="enzo-card reveal">
-            <div class="enzo-portrait-wrap">
-              <img id="enzoPhoto" class="enzo-portrait" src="media/enzo/enzo-portrait.jpg" alt="Enzo the Siberian Husky" loading="lazy" />
+          <div class="enzo-card enzo-card--text-only reveal">
+            <div class="enzo-crest" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="20" cy="24" rx="4.2" ry="5.5" transform="rotate(-14 20 24)" />
+                <ellipse cx="32" cy="18" rx="4.2" ry="5.8" />
+                <ellipse cx="44" cy="24" rx="4.2" ry="5.5" transform="rotate(14 44 24)" />
+                <ellipse cx="14.5" cy="36" rx="3.8" ry="5" transform="rotate(-24 14.5 36)" />
+                <ellipse cx="49.5" cy="36" rx="3.8" ry="5" transform="rotate(24 49.5 36)" />
+                <path d="M32 30c-7.5 0-12.5 5.5-12.5 11.2 0 4.3 3.4 7.3 7.3 7.3 2 0 3.5-.7 5.2-.7s3.2.7 5.2.7c3.9 0 7.3-3 7.3-7.3C44.5 35.5 39.5 30 32 30Z" />
+              </svg>
               <span class="enzo-badge" data-bind="enzo.badge"></span>
             </div>
 
