@@ -64,38 +64,6 @@ window.INVITATION_CONFIG = {
     "music": "./media/music.mp3",
     "gallery": []
   },
-  "program": [
-    {
-      "time": "28 Jan · 3:00 PM",
-      "title": "Mehendi",
-      "note": "Grand Mercure Vadodara Surya Palace"
-    },
-    {
-      "time": "28 Jan · 7:00 PM",
-      "title": "Sangeet",
-      "note": "Laxmi Vilas Palace, Gate No. 3, Vadodara"
-    },
-    {
-      "time": "29 Jan · 9:00 AM",
-      "title": "Anand Karaj",
-      "note": "Gurudwara Guru Gobind Singh Ji, Chhani, Vadodara"
-    },
-    {
-      "time": "29 Jan · 4:30 PM",
-      "title": "Reception of Baraat",
-      "note": "Laxmi Vilas Palace, Vadodara"
-    },
-    {
-      "time": "30 Jan · 7:30 PM",
-      "title": "Cocktail",
-      "note": "Le Amritam, Dehradun"
-    },
-    {
-      "time": "31 Jan · 7:30 PM",
-      "title": "Reception",
-      "note": "Taj Mussoorie Foothills, Dehradun"
-    }
-  ],
   "dressCode": {
     "title": "Festive Royal",
     "description": "Traditional Indian and formal attire is warmly encouraged across our celebrations—from vibrant Mehendi hues, shimmering Sangeet silhouettes, and graceful Anand Karaj modesty to royal Baraat finery and winter-evening elegance in the Dehradun foothills.",
