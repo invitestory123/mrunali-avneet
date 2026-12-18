@@ -1,36 +1,34 @@
 window.INVITATION_CONFIG = {
   "site": {
     "title": "Avneet & Mrunali — Wedding Invitation",
-    "description": "Together with their families, Avneet Singh Gulati and Mrunali Manoj Bhatt warmly invite you to celebrate their wedding festivities in Vadodara & Dehradun."
+    "description": "Together with their families, Avneet Gulati and Mrunali Bhatt warmly invite you to celebrate their wedding festivities in Vadodara & Dehradun."
   },
   "couple": {
     "groomInitial": "A",
     "brideInitial": "M",
     "groom": {
-      "name": "Avneet Singh Gulati",
+      "name": "Avneet Gulati",
       "relation": "S/o Mr Arvind Gulati and Mrs Kanwaljeet Gulati",
-      "parents": "Grand S/o Mr Amarjeet S Gulati and Mrs Harbans K Gulati",
-      "brother": "Brother: Guronak Singh Gulati"
+      "parents": "Grand S/o Mr Amarjeet S Gulati and Mrs Harbans K Gulati"
     },
     "bride": {
-      "name": "Mrunali Manoj Bhatt",
+      "name": "Mrunali Bhatt",
       "relation": "D/o Mr Manoj Bhatt and Mrs Sheetal Bhatt",
-      "parents": "Grand D/o Mr Jagdishchandra Bhatt and Mrs Meenaben Jagdishchandra Bhatt",
-      "brother": "Brother: Dhruv Bhatt"
+      "parents": "Grand D/o Mr Jagdishchandra Bhatt and Mrs Meenaben Jagdishchandra Bhatt"
     }
   },
   "families": {
     "groom": {
       "heading": "Groom's Family",
-      "parents": "Mr Arvind Gulati & Mrs Kanwaljeet Gulati",
-      "grandparents": "Grand S/o Mr Amarjeet S Gulati & Mrs Harbans K Gulati",
-      "sibling": "Brother · Guronak Singh Gulati"
+      "parents": "Parents - Mr Arvind Gulati & Mrs Kanwaljeet Gulati",
+      "grandparents": "Grandparents - Mr Amarjeet S Gulati & Mrs Harbans K Gulati",
+      "sibling": "Brother - Guronak Singh Gulati"
     },
     "bride": {
       "heading": "Bride's Family",
-      "parents": "Mr Manoj Bhatt & Mrs Sheetal Bhatt",
-      "grandparents": "Grand D/o Mr Jagdishchandra Bhatt & Mrs Meenaben Jagdishchandra Bhatt",
-      "sibling": "Brother · Dhruv Bhatt"
+      "parents": "Parents - Mr Manoj Bhatt & Mrs Sheetal Bhatt",
+      "grandparents": "Grandparents - Mr Jagdishchandra Bhatt & Mrs Meenaben Jagdishchandra Bhatt",
+      "sibling": "Brother - Dhruv Bhatt"
     }
   },
   "enzo": {
@@ -47,11 +45,10 @@ window.INVITATION_CONFIG = {
     "invitation": "",
     "heroClosing": "as they celebrate love, laughter,\nand their forever beginning.",
     "welcomeTitle": "A Beautiful Beginning",
-    "welcomeBody": "With hearts full of gratitude and joy, we warmly invite you to join us across four unforgettable days of celebration—from sacred traditions and vibrant festivities in Vadodara to a serene winter reception in the Mussoorie foothills. Your presence will make our joy complete.",
+    "welcomeBody": "With hearts full of gratitude and joy, we warmly invite you to join us in our celebrations—from sacred traditions and vibrant festivities in Vadodara to a serene winter reception in the Mussoorie foothills. Your presence will make our joy complete.",
     "gifts": "Your love, blessings, and presence at our celebrations are the greatest gifts we could ever ask for.",
     "closing": "We can't wait to celebrate with you.",
-    "dua": "Two hearts, one beautiful journey.",
-    "duaTranslation": "May our days ahead be filled with laughter, warmth, and endless love."
+    "dua": "Two hearts, one beautiful journey."
   },
   "wedding": {
     "isoDate": "2027-01-29T16:30:00+05:30",
@@ -59,7 +56,7 @@ window.INVITATION_CONFIG = {
     "day": "Friday",
     "time": "4:30 PM",
     "timezone": "IST",
-    "calendarEvent": "Baraat & Main Wedding"
+    "calendarEvent": "Reception of Baraat"
   },
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
@@ -81,11 +78,11 @@ window.INVITATION_CONFIG = {
     {
       "time": "29 Jan · 9:00 AM",
       "title": "Anand Karaj",
-      "note": "Gurudwara Singh Sabha"
+      "note": "Gurudwara Guru Gobind Singh Ji, Chhani, Vadodara"
     },
     {
       "time": "29 Jan · 4:30 PM",
-      "title": "Baraat & Main Wedding",
+      "title": "Reception of Baraat",
       "note": "Laxmi Vilas Palace, Vadodara"
     },
     {
@@ -95,15 +92,10 @@ window.INVITATION_CONFIG = {
     },
     {
       "time": "31 Jan · 7:30 PM",
-      "title": "Wedding Reception",
+      "title": "Reception",
       "note": "Taj Mussoorie Foothills, Dehradun"
     }
   ],
-  "venue": {
-    "name": "Laxmi Vilas Palace",
-    "address": "Vadodara, Gujarat — Main Wedding Ceremony · 29 January 2027 at 4:30 PM",
-    "mapUrl": "https://maps.app.goo.gl/HiYMSUnMbgykpZ2R6?g_st=ic"
-  },
   "dressCode": {
     "title": "Festive Royal",
     "description": "Traditional Indian and formal attire is warmly encouraged across our celebrations—from vibrant Mehendi hues, shimmering Sangeet silhouettes, and graceful Anand Karaj modesty to royal Baraat finery and winter-evening elegance in the Dehradun foothills.",
@@ -124,16 +116,7 @@ window.INVITATION_CONFIG = {
       "date": "28 January 2027",
       "time": "3:00 PM",
       "location": "Grand Mercure Vadodara Surya Palace",
-      "mapLink": "https://www.google.com/maps/place/Grand+Mercure+Vadodara+Surya+Palace/@22.3069358,73.1811318,17z/data=!4m9!3m8!1s0x395fcf5319d8ad09:0x3edd3c94c48d066f!5m2!4m1!1i2!8m2!3d22.3069358!4d73.1837067!16s%2Fg%2F1tcxn1_f",
-      "theme": {
-        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
-        "text": "#3A070C",
-        "meta": "#A51520",
-        "accent": "#3A070C",
-        "border": "#C9A35F",
-        "onAccent": "#F1E3CE",
-        "button": "#3A070C"
-      }
+      "mapLink": "https://www.google.com/maps/place/Grand+Mercure+Vadodara+Surya+Palace/@22.3069358,73.1811318,17z/data=!4m9!3m8!1s0x395fcf5319d8ad09:0x3edd3c94c48d066f!5m2!4m1!1i2!8m2!3d22.3069358!4d73.1837067!16s%2Fg%2F1tcxn1_f"
     },
     {
       "name": "Sangeet",
@@ -143,16 +126,7 @@ window.INVITATION_CONFIG = {
       "date": "28 January 2027",
       "time": "7:00 PM",
       "location": "Laxmi Vilas Palace, Gate No. 3, Vadodara",
-      "mapLink": "https://www.google.com/maps/place/Laxmi+Vilas+Palace/@22.2939904,73.1891259,17z/data=!3m1!4b1!4m6!3m5!1s0x395fc5f0af2653f7:0x21b69c177c300b0b!8m2!3d22.2939855!4d73.1917008!16zL20vMDh5X3Mz",
-      "theme": {
-        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
-        "text": "#3A070C",
-        "meta": "#A51520",
-        "accent": "#3A070C",
-        "border": "#C9A35F",
-        "onAccent": "#F1E3CE",
-        "button": "#3A070C"
-      }
+      "mapLink": "https://www.google.com/maps/place/Laxmi+Vilas+Palace/@22.2939904,73.1891259,17z/data=!3m1!4b1!4m6!3m5!1s0x395fc5f0af2653f7:0x21b69c177c300b0b!8m2!3d22.2939855!4d73.1917008!16zL20vMDh5X3Mz"
     },
     {
       "name": "Anand Karaj",
@@ -161,36 +135,18 @@ window.INVITATION_CONFIG = {
       "end": "2027-01-29T12:00:00+05:30",
       "date": "29 January 2027",
       "time": "9:00 AM",
-      "location": "Gurudwara Singh Sabha",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=Gurudwara+Singh+Sabha+Vadodara",
-      "theme": {
-        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
-        "text": "#3A070C",
-        "meta": "#A51520",
-        "accent": "#3A070C",
-        "border": "#C9A35F",
-        "onAccent": "#F1E3CE",
-        "button": "#3A070C"
-      }
+      "location": "Gurudwara Guru Gobind Singh Ji, Chhani, Vadodara",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=Gurudwara+Guru+Gobind+Singh+Ji+Chhani+Vadodara"
     },
     {
-      "name": "Baraat & Main Wedding",
+      "name": "Reception of Baraat",
       "icon": "barat",
       "start": "2027-01-29T16:30:00+05:30",
       "end": "2027-01-29T22:30:00+05:30",
       "date": "29 January 2027",
       "time": "4:30 PM",
       "location": "Laxmi Vilas Palace, Vadodara",
-      "mapLink": "https://maps.app.goo.gl/HiYMSUnMbgykpZ2R6?g_st=ic",
-      "theme": {
-        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
-        "text": "#3A070C",
-        "meta": "#A51520",
-        "accent": "#3A070C",
-        "border": "#C9A35F",
-        "onAccent": "#F1E3CE",
-        "button": "#3A070C"
-      }
+      "mapLink": "https://maps.app.goo.gl/HiYMSUnMbgykpZ2R6?g_st=ic"
     },
     {
       "name": "Cocktail",
@@ -200,35 +156,17 @@ window.INVITATION_CONFIG = {
       "date": "30 January 2027",
       "time": "7:30 PM",
       "location": "Le Amritam, Dehradun",
-      "mapLink": "https://www.google.com/maps/place/Le+Amritam/@30.3115611,78.0204655,17z/data=!3m1!4b1!4m9!3m8!1s0x390929a3c64b5e85:0xb35d10d1988f6263!5m2!4m1!1i2!8m2!3d30.3115565!4d78.0230404!16s%2Fg%2F11fn9v65wt",
-      "theme": {
-        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
-        "text": "#3A070C",
-        "meta": "#A51520",
-        "accent": "#3A070C",
-        "border": "#C9A35F",
-        "onAccent": "#F1E3CE",
-        "button": "#3A070C"
-      }
+      "mapLink": "https://www.google.com/maps/place/Le+Amritam/@30.3115611,78.0204655,17z/data=!3m1!4b1!4m9!3m8!1s0x390929a3c64b5e85:0xb35d10d1988f6263!5m2!4m1!1i2!8m2!3d30.3115565!4d78.0230404!16s%2Fg%2F11fn9v65wt"
     },
     {
-      "name": "Wedding Reception",
+      "name": "Reception",
       "icon": "valima",
       "start": "2027-01-31T19:30:00+05:30",
       "end": "2027-01-31T23:00:00+05:30",
       "date": "31 January 2027",
       "time": "7:30 PM",
       "location": "Taj Mussoorie Foothills, Dehradun",
-      "mapLink": "https://www.google.com/maps/place/Taj+Mussoorie+Foothills,+Dehradun/@30.3748812,78.0747876,17z/data=!3m1!4b1!4m9!3m8!1s0x3908d7785f590e79:0xdca065a2b2c7b955!5m2!4m1!1i2!8m2!3d30.3748766!4d78.0773625!16s%2Fg%2F11lzw54gb0",
-      "theme": {
-        "bg": "linear-gradient(145deg, #F6ECDD, #F1E1CB, #EAD3B4)",
-        "text": "#3A070C",
-        "meta": "#A51520",
-        "accent": "#3A070C",
-        "border": "#C9A35F",
-        "onAccent": "#F1E3CE",
-        "button": "#3A070C"
-      }
+      "mapLink": "https://www.google.com/maps/place/Taj+Mussoorie+Foothills,+Dehradun/@30.3748812,78.0747876,17z/data=!3m1!4b1!4m9!3m8!1s0x3908d7785f590e79:0xdca065a2b2c7b955!5m2!4m1!1i2!8m2!3d30.3748766!4d78.0773625!16s%2Fg%2F11lzw54gb0"
     }
   ],
   "rsvp": {
