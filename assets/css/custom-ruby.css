@@ -178,12 +178,12 @@
 }
 .enzo-card {
   position: relative;
-  max-width: 820px;
+  max-width: 880px;
   margin: 0 auto;
-  padding: 46px 40px;
+  padding: 44px 40px;
   display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 36px;
+  grid-template-columns: 280px 1fr;
+  gap: 38px;
   align-items: center;
   background: radial-gradient(ellipse at 20% 20%, rgba(166, 62, 65, 0.25), transparent 65%),
     linear-gradient(135deg, rgba(66, 10, 18, 0.94), rgba(45, 5, 11, 0.98));
@@ -197,28 +197,24 @@
   border: 1px solid rgba(201, 163, 95, 0.28);
   pointer-events: none;
 }
-.enzo-crest {
+.enzo-portrait-wrap {
   position: relative;
   z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 28px 18px 22px;
-  border: 1px solid rgba(201, 163, 95, 0.45);
-  background: radial-gradient(circle at center, rgba(201, 163, 95, 0.14), rgba(39, 4, 9, 0.55));
-  color: #e8c98e;
+  text-align: center;
 }
-.enzo-crest svg {
-  width: 78px;
-  height: 78px;
-  margin-bottom: 14px;
+.enzo-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
 }
 .enzo-badge {
   display: inline-block;
+  margin-top: 12px;
   position: relative;
   z-index: 2;
-  padding: 6px 12px;
+  padding: 6px 14px;
   background: #f1e3ce;
   color: #3a070c;
   border: 1px solid #c9a35f;
@@ -272,8 +268,8 @@
     gap: 24px;
     text-align: center;
   }
-  .enzo-crest {
-    max-width: 220px;
+  .enzo-portrait-wrap {
+    max-width: 260px;
     margin: 0 auto;
     width: 100%;
   }

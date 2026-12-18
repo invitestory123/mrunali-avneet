@@ -62,6 +62,10 @@ window.INVITATION_CONFIG = {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
     "music": "./media/music.mp3",
+    "enzo": {
+      "src": "./media/enzo/enzo-portrait.jpg",
+      "alt": "Enzo the Siberian Husky on ruby velvet"
+    },
     "gallery": []
   },
   "dressCode": {
