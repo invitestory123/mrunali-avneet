@@ -97,8 +97,8 @@ window.INVITATION_CONFIG = {
       "end": "2027-01-28T23:00:00+05:30",
       "date": "28 January 2027",
       "time": "7:00 PM",
-      "location": "Laxmi Vilas Palace, Gate No. 3, Vadodara",
-      "mapLink": "https://www.google.com/maps/place/Laxmi+Vilas+Palace/@22.2939904,73.1891259,17z/data=!3m1!4b1!4m6!3m5!1s0x395fc5f0af2653f7:0x21b69c177c300b0b!8m2!3d22.2939855!4d73.1917008!16zL20vMDh5X3Mz"
+      "location": "Laxmi Vilas Palace, Vadodara",
+      "mapLink": "https://maps.app.goo.gl/HiYMSUnMbgykpZ2R6?g_st=ic"
     },
     {
       "name": "Anand Karaj",
